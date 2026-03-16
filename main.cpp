@@ -15,13 +15,11 @@ int main()
     int max = array[0];
 
     for(int i=1;i < szz;i++)
-    {
         if(array[i] > max) max = array[i];
-    }
     bool unique = true;
     int notExist = max+1;
     int countEl=0;
-    for(int i=0;i < szz;i++)
+    for(int i=0; i < szz; i++)
     {
         int jx = i+1;
         if(array[i]!= notExist)
@@ -45,6 +43,7 @@ int main()
             countEl++;
         else
             array[i] = notExist;
+
     }
 
     printf("countEl = %d\n", countEl);
